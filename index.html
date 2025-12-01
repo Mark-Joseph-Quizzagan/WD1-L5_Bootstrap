@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--links bootstrap css-->
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <!--links bootstrap js-->
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+    <title>Carousel</title>
+</head>
+
+<body>
+    <!--Navigation bar-->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <!--Brand Name-->
+            <a class="navbar-brand" href="#">Patofito</a>
+            <!--Humberger Menu-->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarburger" aria-controls="navbarburger" aria-expanded="false" aria-label="Burger Nav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+            <!--Collapsible Navigation links-->
+            <div class="collapse navbar-collapse" id="navbarburger">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <b>HOME</b>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <b>DANCES</b>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <b>ABOUT</b>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!--Body carousel-->
+    <div id="carouselCaption" class="carousel slide">
+        <div class="carousel-inner">
+            <!--carousel item to onr image and caption-->
+            <div class="carousel-item active">
+                <img src="img/Puerto Princesa.jpeg" class="d-block w-100" alt="..." />
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Puerto Princesa</h5>
+                    <p>Puerto Princesa is a coastal city on Palawan Island in the western Philippines.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="img/Banaue Rice Terreces.jpeg" class="d-block w-100" alt="..." />
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Banaue Rice Terreces</h5>
+                    <p>The ancient, hand-carved terraces in the mountains of Ifugao, Philippines, built over 2,000 years ago by the ancestors of the Igorot people.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="img/Mayon Volcano.jpeg" class="d-block w-100" alt="..." />
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Mayon Volcano</h5>
+                    <p>Mayon also known as Mount Mayon and Mayon Volcano is an active stratovolcano in the province of Albay in Bicol, Philippines.</p>
+                </div>
+            </div>
+        </div>
+
+        <!--Prev and Next buttons-->
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselCaption" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselCaption" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+    <!--Body description-->
+    <div class="row align-items-center text-center">
+        <!--Short Description-->
+        <div class="col-6 text-center py-5"></div>
+        <div>
+            <h1>Welcome to the Philippines</h1>
+            <h2>It is more FUN in the Philippines!</h2>
+        </div>
+
+        <div>
+            <h5>
+                Welcome to the Philippines, a beautiful land of vibrant culture, warm smiles, and breathtaking scenery. Enjoy stunning beaches, rich history, and delicoius dishes.
+            </h5>
+        </div>
+    </div>
+
+
+    <!--Body cards-->
+    <div class="row px-5 py-5 bg-light justify-content-center">
+        <!--3 cards with types of flower and button-->
+        <div class="card mx-2" style="width: 18rem">
+            <img src="img/hopia.jpeg" alt="img/hopia" class="card-img-top" />
+            <div class="card-body">
+                <h5 class="card-title">Product</h5>
+                <p class="card-text">Hopia</p>
+                <a href="#" class="btn btn-success">Add to Cart</a>
+            </div>
+        </div>
+        <div class="card mx-2" style="width: 18rem">
+            <img src="img/souvenir.jpeg" alt="img/souvenir" class="card-img-top" />
+            <div class="card-body">
+                <h5 card-title>Product/h5>
+                <p class="card-text">Souvenir</p>
+                <a href="#" class="btn btn-success">Add to Cart</a>
+            </div>
+        </div>
+        <div class="card mx-2" style="width: 18rem">
+            <img src="img/laing.jpeg" alt="img/laing" class="card-img-top" />
+            <div class="card-body">
+                <h5 card-title>Product</h5>
+                <p class="card-text">Laing in a jar</p>
+                <a href="#" class="btn btn-success">Add to Cart</a>
+            </div>
+        </div>
+    </div>
+
+    <!--Footer-->
+    <div class="py-2 bg-dark text-light text-center">
+        <p>Develeloped by: QUIZZAGAN, MARKO JOSEPH Q.</p>
+    </div>
+    <script src="rsc/js/bootstrap.min.js"></script>
+</body>
+
+</html>
